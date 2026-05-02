@@ -1,0 +1,9 @@
+import requests
+
+ACCESS_TOKEN = "EAAN8pZC5KOA8BRWFwISxxsySoDZB0zxAv5Hir2tDqNvZAca9CLGSHiaoWLePPaohnj0o7sc4AidjKUY8qV9a9MhMy09PU2wfwwe9enUZCUOZAgPUvOe4SkLxYGuMLEsXY5IwoYpAai1C76Cv3CXfUd49g6K6SEdcErp3JzO6xSdxmU0W2LtVkmZAHxBlFLVQieNKYLNipN7Tl0ZBcetpwheb4FeVaBdlShOaUMCqdEv8xQpAduOTZBzZAxLoO0yoEeVtnOswBm3bEv6SdGSN7yXP4im6t"
+
+url = f"https://graph.facebook.com/v19.0/me?access_token={ACCESS_TOKEN}"
+
+response = requests.get(url)
+
+print(response.json())
